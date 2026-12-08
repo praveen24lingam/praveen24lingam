@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="100%" fill="none">
+  <style>
+    .f { font-family: 'Segoe UI', Ubuntu, -apple-system, 'Helvetica Neue', sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes in    { 0% { opacity: 0; transform: translateY(30px); } 100% { opacity: 1; transform: none; } }
+    @keyframes trace { to { stroke-dashoffset: -100; } }
+    @keyframes dot   { 0%,100% { opacity: 1; } 50% { opacity: .2; } }
+    @keyframes bar   { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
+    .c  { opacity: 0; animation: in .8s cubic-bezier(.2,.9,.2,1) both; }
+    .tr { stroke-dasharray: 18 82; animation: trace 3.2s linear infinite; }
+    .dt { animation: dot 1.6s ease-in-out infinite; }
+    .br { transform-box: fill-box; transform-origin: left; animation: bar 1.4s cubic-bezier(.6,0,.2,1) both; }
+  </style>
+  <defs>
+    <linearGradient id="cb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#13102A"/><stop offset="1" stop-color="#090814"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Row 1 -->
+  <g transform="translate(6 8)"><g class="c" style="animation-delay:.1s">
+    <rect width="316" height="150" rx="16" fill="url(#cb)" stroke="#1E1B3A"/>
+    <rect class="tr" x="1" y="1" width="314" height="148" rx="15" pathLength="100" stroke="#22D3EE" stroke-width="2.5" stroke-linecap="round"/>
+    <circle class="dt" cx="26" cy="28" r="5" fill="#22D3EE"/>
+    <text x="40" y="33" class="m" font-size="11" fill="#67E8F9" letter-spacing="2">HACKATHON</text>
+    <text x="22" y="70" class="f" font-size="20" font-weight="800" fill="#F8FAFC">Aamcho Bastar</text>
+    <text x="22" y="94" class="f" font-size="13" fill="#94A3B8">Hackathon web platform</text>
+    <rect x="22" y="120" width="272" height="4" rx="2" fill="#1E1B3A"/><rect class="br" x="22" y="120" width="272" height="4" rx="2" fill="#22D3EE" style="animation-delay:.6s"/>
+  </g></g>
+
+  <g transform="translate(342 8)"><g class="c" style="animation-delay:.25s">
+    <rect width="316" height="150" rx="16" fill="url(#cb)" stroke="#1E1B3A"/>
+    <rect class="tr" x="1" y="1" width="314" height="148" rx="15" pathLength="100" stroke="#A3E635" stroke-width="2.5" stroke-linecap="round" style="animation-delay:-.5s"/>
+    <circle class="dt" cx="26" cy="28" r="5" fill="#A3E635" style="animation-delay:-.3s"/>
+    <text x="40" y="33" class="m" font-size="11" fill="#BEF264" letter-spacing="2">AUTOMATION</text>
+    <text x="22" y="70" class="f" font-size="20" font-weight="800" fill="#F8FAFC">Navgurukul Automation</text>
+    <text x="22" y="94" class="f" font-size="13" fill="#94A3B8">Operations &amp; workflow automation</text>
+    <rect x="22" y="120" width="272" height="4" rx="2" fill="#1E1B3A"/><rect class="br" x="22" y="120" width="272" height="4" rx="2" fill="#A3E635" style="animation-delay:.75s"/>
+  </g></g>
+
+  <g transform="translate(678 8)"><g class="c" style="animation-delay:.4s">
+    <rect width="316" height="150" rx="16" fill="url(#cb)" stroke="#1E1B3A"/>
+    <rect class="tr" x="1" y="1" width="314" height="148" rx="15" pathLength="100" stroke="#A78BFA" stroke-width="2.5" stroke-linecap="round" style="animation-delay:-1s"/>
+    <circle class="dt" cx="26" cy="28" r="5" fill="#A78BFA" style="animation-delay:-.6s"/>
+    <text x="40" y="33" class="m" font-size="11" fill="#C4B5FD" letter-spacing="2">FULL-STACK</text>
+    <text x="22" y="70" class="f" font-size="20" font-weight="800" fill="#F8FAFC">IdeaHub</text>
+    <text x="22" y="94" class="f" font-size="13" fill="#94A3B8">Collaborative idea &amp; project hub</text>
+    <rect x="22" y="120" width="272" height="4" rx="2" fill="#1E1B3A"/><rect class="br" x="22" y="120" width="272" height="4" rx="2" fill="#A78BFA" style="animation-delay:.9s"/>
+  </g></g>
+
+  <!-- Row 2 -->
+  <g transform="translate(6 172)"><g class="c" style="animation-delay:.55s">
+    <rect width="316" height="150" rx="16" fill="url(#cb)" stroke="#1E1B3A"/>
+    <rect class="tr" x="1" y="1" width="314" height="148" rx="15" pathLength="100" stroke="#F472B6" stroke-width="2.5" stroke-linecap="round" style="animation-delay:-1.5s"/>
+    <circle class="dt" cx="26" cy="28" r="5" fill="#F472B6" style="animation-delay:-.9s"/>
+    <text x="40" y="33" class="m" font-size="11" fill="#F9A8D4" letter-spacing="2">AI · DASHBOARD</text>
+    <text x="22" y="70" class="f" font-size="20" font-weight="800" fill="#F8FAFC">AI Agent Dashboard</text>
+    <text x="22" y="94" class="f" font-size="13" fill="#94A3B8">AI agent monitoring dashboard</text>
+    <rect x="22" y="120" width="272" height="4" rx="2" fill="#1E1B3A"/><rect class="br" x="22" y="120" width="272" height="4" rx="2" fill="#F472B6" style="animation-delay:1.05s"/>
+  </g></g>
+
+  <g transform="translate(342 172)"><g class="c" style="animation-delay:.7s">
+    <rect width="316" height="150" rx="16" fill="url(#cb)" stroke="#1E1B3A"/>
+    <rect class="tr" x="1" y="1" width="314" height="148" rx="15" pathLength="100" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" style="animation-delay:-2s"/>
+    <circle class="dt" cx="26" cy="28" r="5" fill="#38BDF8" style="animation-delay:-1.2s"/>
+    <text x="40" y="33" class="m" font-size="11" fill="#7DD3FC" letter-spacing="2">TYPESCRIPT</text>
+    <text x="22" y="70" class="f" font-size="20" font-weight="800" fill="#F8FAFC">Main Portfolio</text>
+    <text x="22" y="94" class="f" font-size="13" fill="#94A3B8">Developer portfolio</text>
+    <rect x="22" y="120" width="272" height="4" rx="2" fill="#1E1B3A"/><rect class="br" x="22" y="120" width="272" height="4" rx="2" fill="#38BDF8" style="animation-delay:1.2s"/>
+  </g></g>
+
+  <g transform="translate(678 172)"><g class="c" style="animation-delay:.85s">
+    <rect width="316" height="150" rx="16" fill="url(#cb)" stroke="#1E1B3A"/>
+    <rect class="tr" x="1" y="1" width="314" height="148" rx="15" pathLength="100" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" style="animation-delay:-2.5s"/>
+    <circle class="dt" cx="26" cy="28" r="5" fill="#FBBF24" style="animation-delay:-1.5s"/>
+    <text x="40" y="33" class="m" font-size="11" fill="#FDE68A" letter-spacing="2">TYPESCRIPT</text>
+    <text x="22" y="70" class="f" font-size="20" font-weight="800" fill="#F8FAFC">Onboarding Automation</text>
+    <text x="22" y="94" class="f" font-size="13" fill="#94A3B8">Automated onboarding workflows</text>
+    <rect x="22" y="120" width="272" height="4" rx="2" fill="#1E1B3A"/><rect class="br" x="22" y="120" width="272" height="4" rx="2" fill="#FBBF24" style="animation-delay:1.35s"/>
+  </g></g>
+</svg>

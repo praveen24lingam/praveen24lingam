@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="100%" fill="none">
+  <style>
+    .f { font-family: 'Segoe UI', Ubuntu, -apple-system, 'Helvetica Neue', sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes pop   { 0% { opacity: 0; transform: translateY(40px) scale(.9); } 100% { opacity: 1; transform: none; } }
+    @keyframes bob   { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    @keyframes ring  { from { stroke-dashoffset: 170; } }
+    @keyframes spin  { to { transform: rotate(360deg); } }
+    @keyframes shine { 0% { transform: translateX(-220px) skewX(-20deg); } 40%,100% { transform: translateX(260px) skewX(-20deg); } }
+    .card { opacity: 0; animation: pop .8s cubic-bezier(.2,.9,.2,1.2) both; }
+    .bob  { animation: bob 4s ease-in-out infinite; }
+    .rg   { stroke-dasharray: 170; animation: ring 1.6s cubic-bezier(.6,0,.2,1) both; }
+    .sp   { transform-box: fill-box; transform-origin: center; animation: spin 6s linear infinite; }
+    .sh   { animation: shine 4.5s ease-in-out infinite; }
+  </style>
+  <defs>
+    <linearGradient id="cb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14112B"/><stop offset="1" stop-color="#0A0918"/>
+    </linearGradient>
+    <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="k1"><rect x="0" y="0" width="184" height="170" rx="16"/></clipPath>
+  </defs>
+
+  <!-- card template: translate per card -->
+  <g transform="translate(8 15)">
+    <g class="card" style="animation-delay:.1s"><g class="bob">
+      <rect width="184" height="170" rx="16" fill="url(#cb)" stroke="#22D3EE" stroke-opacity=".45"/>
+      <g clip-path="url(#k1)"><rect class="sh" x="0" y="0" width="80" height="170" fill="url(#sw)"/></g>
+      <circle cx="92" cy="62" r="27" stroke="#1E293B" stroke-width="5"/>
+      <circle class="rg" cx="92" cy="62" r="27" stroke="#22D3EE" stroke-width="5" stroke-linecap="round" stroke-dashoffset="20" transform="rotate(-90 92 62)" style="animation-delay:.5s"/>
+      <text x="92" y="68" text-anchor="middle" class="m" font-size="15" font-weight="800" fill="#67E8F9">&lt;/&gt;</text>
+      <text x="92" y="122" text-anchor="middle" class="f" font-size="16" font-weight="800" fill="#F8FAFC">Full-Stack</text>
+      <text x="92" y="144" text-anchor="middle" class="m" font-size="11" fill="#94A3B8">MERN · Next.js</text>
+    </g></g>
+  </g>
+
+  <g transform="translate(206 15)">
+    <g class="card" style="animation-delay:.25s"><g class="bob" style="animation-delay:-.8s">
+      <rect width="184" height="170" rx="16" fill="url(#cb)" stroke="#A78BFA" stroke-opacity=".45"/>
+      <g clip-path="url(#k1)"><rect class="sh" x="0" y="0" width="80" height="170" fill="url(#sw)" style="animation-delay:.4s"/></g>
+      <circle cx="92" cy="62" r="27" stroke="#1E293B" stroke-width="5"/>
+      <circle class="rg" cx="92" cy="62" r="27" stroke="#A78BFA" stroke-width="5" stroke-linecap="round" stroke-dashoffset="30" transform="rotate(-90 92 62)" style="animation-delay:.65s"/>
+      <text x="92" y="68" text-anchor="middle" class="m" font-size="15" font-weight="800" fill="#C4B5FD">TS</text>
+      <text x="92" y="122" text-anchor="middle" class="f" font-size="16" font-weight="800" fill="#F8FAFC">Languages</text>
+      <text x="92" y="144" text-anchor="middle" class="m" font-size="11" fill="#94A3B8">TS · JS · Python</text>
+    </g></g>
+  </g>
+
+  <g transform="translate(404 15)">
+    <g class="card" style="animation-delay:.4s"><g class="bob" style="animation-delay:-1.6s">
+      <rect width="184" height="170" rx="16" fill="url(#cb)" stroke="#F472B6" stroke-opacity=".45"/>
+      <g clip-path="url(#k1)"><rect class="sh" x="0" y="0" width="80" height="170" fill="url(#sw)" style="animation-delay:.8s"/></g>
+      <g class="sp"><polygon points="92,36 114,49 114,75 92,88 70,75 70,49" stroke="#F472B6" stroke-width="3" stroke-dasharray="8 6"/></g>
+      <circle cx="92" cy="62" r="9" fill="#F472B6"/>
+      <text x="92" y="122" text-anchor="middle" class="f" font-size="16" font-weight="800" fill="#F8FAFC">AI Agents</text>
+      <text x="92" y="144" text-anchor="middle" class="m" font-size="11" fill="#94A3B8">LangGraph · Gemini</text>
+    </g></g>
+  </g>
+
+  <g transform="translate(602 15)">
+    <g class="card" style="animation-delay:.55s"><g class="bob" style="animation-delay:-2.4s">
+      <rect width="184" height="170" rx="16" fill="url(#cb)" stroke="#FBBF24" stroke-opacity=".45"/>
+      <g clip-path="url(#k1)"><rect class="sh" x="0" y="0" width="80" height="170" fill="url(#sw)" style="animation-delay:1.2s"/></g>
+      <ellipse cx="92" cy="44" rx="24" ry="8" stroke="#FBBF24" stroke-width="3"/>
+      <path d="M68 44 v34 a24 8 0 0 0 48 0 v-34" stroke="#FBBF24" stroke-width="3"/>
+      <path d="M68 61 a24 8 0 0 0 48 0" stroke="#FBBF24" stroke-width="3" stroke-dasharray="4 4"/>
+      <text x="92" y="122" text-anchor="middle" class="f" font-size="16" font-weight="800" fill="#F8FAFC">Data</text>
+      <text x="92" y="144" text-anchor="middle" class="m" font-size="11" fill="#94A3B8">Postgres · Mongo</text>
+    </g></g>
+  </g>
+
+  <g transform="translate(800 15)">
+    <g class="card" style="animation-delay:.7s"><g class="bob" style="animation-delay:-3.2s">
+      <rect width="184" height="170" rx="16" fill="url(#cb)" stroke="#A3E635" stroke-opacity=".45"/>
+      <g clip-path="url(#k1)"><rect class="sh" x="0" y="0" width="80" height="170" fill="url(#sw)" style="animation-delay:1.6s"/></g>
+      <path d="M98 34 L74 68 H92 L86 92 L112 54 H94 Z" fill="#A3E635"/>
+      <text x="92" y="122" text-anchor="middle" class="f" font-size="16" font-weight="800" fill="#F8FAFC">Vibe Coding</text>
+      <text x="92" y="144" text-anchor="middle" class="m" font-size="11" fill="#94A3B8">idea → shipped</text>
+    </g></g>
+  </g>
+</svg>

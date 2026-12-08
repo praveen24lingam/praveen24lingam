@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="100%" fill="none">
+  <style>
+    .f { font-family: 'Segoe UI', Ubuntu, -apple-system, 'Helvetica Neue', sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes wave { to { transform: translateX(-500px); } }
+    @keyframes up   { 0% { opacity: 0; transform: translateY(20px); } 100% { opacity: 1; transform: none; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    .w1 { animation: wave 7s linear infinite; }
+    .w2 { animation: wave 11s linear infinite reverse; }
+    .w3 { animation: wave 15s linear infinite; }
+    .t  { opacity: 0; animation: up .9s cubic-bezier(.2,.9,.2,1) .2s both; }
+    .t2 { opacity: 0; animation: up .9s cubic-bezier(.2,.9,.2,1) .5s both; }
+    .cur { animation: blink 1s steps(1) infinite; }
+  </style>
+  <defs>
+    <linearGradient id="neon" x1="0" y1="0" x2="500" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset=".33" stop-color="#A78BFA"/><stop offset=".66" stop-color="#F472B6"/><stop offset="1" stop-color="#22D3EE"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="500 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+
+  <text class="f t" x="500" y="52" text-anchor="middle" font-size="30" font-weight="900" fill="url(#neon)">Let's build something wild together</text>
+  <text class="m t2" x="500" y="82" text-anchor="middle" font-size="13" fill="#94A3B8" letter-spacing="3">THANKS FOR VISITING // SEE YOU IN THE COMMITS<tspan class="cur" fill="#22D3EE"> _</tspan></text>
+
+  <!-- waves: each path is 2 periods wide (period 500) so translating -500 loops seamlessly -->
+  <g class="w3" opacity=".35">
+    <path d="M0 140 Q125 110 250 140 T500 140 T750 140 T1000 140 T1250 140 T1500 140 V200 H0 Z" fill="#7C3AED"/>
+  </g>
+  <g class="w2" opacity=".45">
+    <path d="M0 155 Q125 130 250 155 T500 155 T750 155 T1000 155 T1250 155 T1500 155 T1750 155 V200 H0 Z" fill="#DB2777"/>
+  </g>
+  <g class="w1" opacity=".7">
+    <path d="M0 170 Q125 150 250 170 T500 170 T750 170 T1000 170 T1250 170 T1500 170 V200 H0 Z" fill="#0891B2"/>
+  </g>
+</svg>
