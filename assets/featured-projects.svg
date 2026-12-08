@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="100%" fill="none">
+  <defs>
+    <linearGradient id="p1" x1="0" y1="0" x2="434" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C243B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="p2" x1="0" y1="0" x2="434" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2D26" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="p3" x1="0" y1="0" x2="434" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#221538" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="p4" x1="0" y1="0" x2="434" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2A1F0D" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <g transform="translate(8, 8)">
+    <rect width="434" height="130" rx="14" fill="url(#p1)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+    <rect x="20" y="18" width="104" height="22" rx="6" fill="#0369A1" fill-opacity="0.45" />
+    <text x="72" y="33" text-anchor="middle" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">HACKATHON</text>
+    <text x="20" y="66" fill="#F0F9FF" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="800">Aamcho_Bastar_Hackathon</text>
+    <text x="20" y="90" fill="#BAE6FD" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Large-scale web platform built for the Bastar hackathon.</text>
+    <text x="20" y="110" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="11">HTML • CSS • Web Platform</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(458, 8)">
+    <rect width="434" height="130" rx="14" fill="url(#p2)" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.5" />
+    <rect x="20" y="18" width="112" height="22" rx="6" fill="#047857" fill-opacity="0.45" />
+    <text x="76" y="33" text-anchor="middle" fill="#6EE7B7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">AUTOMATION</text>
+    <text x="20" y="66" fill="#ECFDF5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="800">Navgurukul_Automation</text>
+    <text x="20" y="90" fill="#A7F3D0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Workflow &amp; operations automation suite in JavaScript.</text>
+    <text x="20" y="110" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="11">JavaScript • Node.js • Automation</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(8, 152)">
+    <rect width="434" height="130" rx="14" fill="url(#p3)" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.5" />
+    <rect x="20" y="18" width="104" height="22" rx="6" fill="#5B21B6" fill-opacity="0.45" />
+    <text x="72" y="33" text-anchor="middle" fill="#DDD6FE" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">FULL-STACK</text>
+    <text x="20" y="66" fill="#F5F3FF" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="800">IdeaHub</text>
+    <text x="20" y="90" fill="#DDD6FE" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Collaborative platform for sharing and building project ideas.</text>
+    <text x="20" y="110" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="11">JavaScript • Full-Stack Web</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(458, 152)">
+    <rect width="434" height="130" rx="14" fill="url(#p4)" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1.5" />
+    <rect x="20" y="18" width="118" height="22" rx="6" fill="#92400E" fill-opacity="0.45" />
+    <text x="79" y="33" text-anchor="middle" fill="#FDE68A" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">AI &amp; PORTFOLIO</text>
+    <text x="20" y="66" fill="#FFFBEB" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="800">ai-agent-dashboard &amp; main-portfolio</text>
+    <text x="20" y="90" fill="#FDE68A" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">AI agent monitoring UI &amp; TypeScript developer portfolio.</text>
+    <text x="20" y="110" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="11">TypeScript • JavaScript • AI UI</text>
+  </g>
+</svg>

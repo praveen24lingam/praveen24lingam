@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 92" width="100%" fill="none">
+  <rect width="880" height="92" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Card 1 -->
+  <g transform="translate(14, 14)">
+    <rect width="160" height="64" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35" />
+    <text x="14" y="25" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">CORE STACK</text>
+    <text x="14" y="48" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="800">MERN + Next.js</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(187, 14)">
+    <rect width="160" height="64" rx="10" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.35" />
+    <text x="14" y="25" fill="#C7D2FE" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">LANGUAGES</text>
+    <text x="14" y="48" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="800">TS · JS · Python</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(360, 14)">
+    <rect width="160" height="64" rx="10" fill="#0F172A" stroke="#34D399" stroke-opacity="0.35" />
+    <text x="14" y="25" fill="#6EE7B7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">AI WORKFLOW</text>
+    <text x="14" y="48" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="800">Gemini + OpenAI</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(533, 14)">
+    <rect width="160" height="64" rx="10" fill="#0F172A" stroke="#F472B6" stroke-opacity="0.35" />
+    <text x="14" y="25" fill="#FBCFE8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">DATA &amp; ORM</text>
+    <text x="14" y="48" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="800">Postgres · Prisma</text>
+  </g>
+
+  <!-- Card 5 -->
+  <g transform="translate(706, 14)">
+    <rect width="160" height="64" rx="10" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.35" />
+    <text x="14" y="25" fill="#FDE68A" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">BUILD STYLE</text>
+    <text x="14" y="48" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="800">Vibe Coding ⚡</text>
+  </g>
+</svg>
