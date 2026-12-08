@@ -1,56 +1,46 @@
-<div align="center">
-  <img src="assets/intro.svg" width="100%" alt="Praveen Lingam — Full-Stack &amp; AI Developer" />
-</div>
+# Hi, I'm Praveen Lingam 👋
 
-<br />
+<a href="https://github.com/praveen24lingam">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1200&color=58A6FF&vCenter=true&width=520&height=30&lines=Full-Stack+%26+AI+Developer;Building+AI+agents+and+automation+tools;MERN+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Python" alt="Full-Stack & AI Developer" />
+</a>
 
-<div align="center">
-  <img src="assets/about.svg" width="100%" alt="About: I build full-stack apps and AI agents, and automate the boring parts of work." />
-</div>
+I build full-stack web applications, AI agents and workflow automation. I work mostly with the MERN stack, Next.js, TypeScript and Python, and use OpenAI, Gemini, LangChain and LangGraph to add AI to real products.
 
-<br />
+- 🔭 Currently building agent workflows and automation tools
+- 🤝 Open to collaborate on full-stack apps, AI agents and developer tooling
+- ⚡ I like shipping fast — idea to working product
 
-<div align="center">
-  <img src="assets/stack.svg" width="100%" alt="Stack: Frontend, Backend, AI &amp; Agents, Data &amp; DevOps" />
-</div>
+## Tech Stack
 
-<br />
+<img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,express,nestjs,tailwind,postgres,mongodb,redis,prisma,supabase,docker,githubactions,vercel,aws&perline=9" alt="Tech stack" />
 
-<div align="center">
-  <img src="assets/work.svg" width="100%" alt="Selected work" />
-</div>
+**AI:** OpenAI API · Gemini API · LangChain · LangGraph · Pandas · NumPy
 
-<div align="center">
-  <sub>
-    <a href="https://github.com/praveen24lingam/Aamcho_Bastar_Hackathon">Aamcho Bastar</a> &nbsp;·&nbsp;
-    <a href="https://github.com/praveen24lingam/Navgurukul_Automation">Navgurukul Automation</a> &nbsp;·&nbsp;
-    <a href="https://github.com/praveen24lingam/IdeaHub">IdeaHub</a> &nbsp;·&nbsp;
-    <a href="https://github.com/praveen24lingam/ai-agent-dashboard">AI Agent Dashboard</a> &nbsp;·&nbsp;
-    <a href="https://github.com/praveen24lingam/main-portfolio">Main Portfolio</a> &nbsp;·&nbsp;
-    <a href="https://github.com/praveen24lingam/Onboarding-automation">Onboarding Automation</a>
-  </sub>
-</div>
+## Featured Projects
 
-<br />
+| Project | Description | Tech |
+| :-- | :-- | :-- |
+| [Aamcho Bastar](https://github.com/praveen24lingam/Aamcho_Bastar_Hackathon) | Hackathon web platform | HTML, Web |
+| [Navgurukul Automation](https://github.com/praveen24lingam/Navgurukul_Automation) | Operations and workflow automation | JavaScript |
+| [IdeaHub](https://github.com/praveen24lingam/IdeaHub) | Collaborative idea and project hub | Full-Stack |
+| [AI Agent Dashboard](https://github.com/praveen24lingam/ai-agent-dashboard) | Monitoring dashboard for AI agents | TypeScript, AI |
+| [Main Portfolio](https://github.com/praveen24lingam/main-portfolio) | Personal developer portfolio | TypeScript |
+| [Onboarding Automation](https://github.com/praveen24lingam/Onboarding-automation) | Automated onboarding workflows | TypeScript |
 
 <details>
-<summary><sub>Full tech list</sub></summary>
+<summary><b>Full skill list</b></summary>
 
 <br />
 
 - **Languages:** JavaScript, TypeScript, Python, Java, C, C++, SQL
-- **Frontend:** React, Next.js, Vue, Angular, Tailwind CSS, Shadcn UI, MUI, Framer Motion, GSAP, Three.js, D3.js
-- **State:** Redux Toolkit, Zustand, TanStack Query
+- **Frontend:** React, Next.js, Tailwind CSS, Shadcn UI, MUI, Redux Toolkit, Zustand, TanStack Query, Framer Motion, GSAP, Three.js
 - **Backend:** Node.js, Express, NestJS, REST, GraphQL, WebSockets, Socket.io, JWT, OAuth 2.0
-- **Data:** PostgreSQL, MongoDB, MySQL, SQLite, Redis, Neo4j, Prisma, Drizzle, Mongoose, Supabase, Firebase
-- **AI:** OpenAI API, Gemini API, LangChain, LangGraph, Pandas, NumPy
+- **Databases:** PostgreSQL, MongoDB, MySQL, SQLite, Redis, Neo4j, Prisma, Drizzle, Mongoose, Supabase, Firebase
 - **Mobile & Desktop:** React Native, Expo, Flutter, Tauri
 - **Testing & DevOps:** Jest, Vitest, Playwright, Pytest, Docker, GitHub Actions, GitLab CI/CD, Vercel, Netlify, Render, Railway, AWS
 
 </details>
 
-<br />
+---
 
-<div align="center">
-  <img src="assets/outro.svg" width="100%" alt="Let's build something." />
-</div>
+<sub>Thanks for visiting — feel free to explore my repositories or reach out to collaborate.</sub>
