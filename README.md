@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f3a5f&height=170&text=Praveen%20Lingam&fontSize=46&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20%26%20AI%20Developer&descSize=18&descAlignY=68&descColor=9fb3c8&animation=fadeIn" alt="Praveen Lingam — Full-Stack & AI Developer" />
+<img width="100%" src="banner.svg" alt="Praveen Lingam — Full-Stack &amp; AI Developer" />
 
 <a href="https://github.com/praveen24lingam"><img src="https://img.shields.io/badge/GitHub-praveen24lingam-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <img src="https://komarev.com/ghpvc/?username=praveen24lingam&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" />
