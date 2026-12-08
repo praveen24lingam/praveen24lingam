@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Praveen Lingam — Build for the real world. Health access, employee onboarding, AI evaluation." />
+<img src="https://raw.githubusercontent.com/praveen24lingam/praveen24lingam/main/assets/profile-hero.svg?v=reviewpilot-1" width="100%" alt="Praveen Lingam — software for real work. Health access, people operations, code review." />
 
-<a href="https://github.com/praveen24lingam?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Explore%20repositories-24314A?style=flat-square&logo=github&logoColor=white" alt="Browse repositories" /></a>
+<a href="https://github.com/praveen24lingam/PR-Reviewer-Agent"><img src="https://img.shields.io/badge/BUILDING-ReviewPilot-26324A?style=flat-square&logo=github&logoColor=white" alt="ReviewPilot source code" /></a>
 &nbsp;
-<a href="https://github.com/praveen24lingam"><img src="https://img.shields.io/badge/PROFILE-View%20all%20work-176B68?style=flat-square&logo=github&logoColor=white" alt="Explore my work" /></a>
+<a href="https://pr-reviewer-agent-i3su.onrender.com/dashboard"><img src="https://img.shields.io/badge/OPEN-Live%20review%20dashboard-176B68?style=flat-square&logo=github&logoColor=white" alt="ReviewPilot live dashboard" /></a>
 
 </div>
 
@@ -12,54 +12,66 @@
 <tr>
 <td width="58%" valign="top">
 
-### What I work on
+### What I make
 
-I’m Praveen. I build across the product: the screens people use, the APIs behind them, and the workflows that keep things moving.
+I’m Praveen. I work across product UI, APIs, and the workflows behind them. The common thread in my recent work: software should help someone make progress without taking the decision away from them.
 
-Recent projects have taken me from a Hindi/English health access app to employee onboarding at Navgurukul, and a dashboard for evaluating AI agents. Different domains; the same question: **what would make this easier for the person using it?**
+Right now I’m building **ReviewPilot**, a GitHub App that waits for CI, reviews only changed code, and leaves every merge decision with the team.
 
 </td>
 <td width="42%" valign="top">
 
-### My everyday stack
+### Tools I use
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,supabase,postgres,prisma,redis&theme=dark&perline=5" alt="TypeScript, JavaScript, React, Next.js, Node.js, NestJS, Supabase, PostgreSQL, Prisma, Redis" />
+<img src="https://skillicons.dev/icons?i=ts,nodejs,postgres,prisma,docker,githubactions&theme=dark&perline=3" alt="TypeScript, Node.js, PostgreSQL, Prisma, Docker, GitHub Actions" />
 
-<sub>Also in my repos: MongoDB · Tailwind · Docker · Gemini</sub>
+<sub>Probot · Gemini · Slack · Vitest</sub>
 
 </td>
 </tr>
 </table>
 
-## Selected projects
+## Work in progress
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="39%" valign="middle">
+<a href="https://github.com/praveen24lingam/PR-Reviewer-Agent"><img src="https://raw.githubusercontent.com/praveen24lingam/PR-Reviewer-Agent/main/docs/assets/review-terminal.svg" width="100%" alt="Animated ReviewPilot pull request review terminal" /></a>
+</td>
+<td width="61%" valign="top">
 
-#### [Sehat360 ↗](https://github.com/praveen24lingam/Sehat360)
+### [ReviewPilot · PR Reviewer Agent ↗](https://github.com/praveen24lingam/PR-Reviewer-Agent)
 
-**Health information, in Hindi and English.** Find public schemes and medicines, track vaccinations, explore maternal care, and keep health details together in a mobile-first app.
+A GitHub App for a better first pass on pull requests. It waits for selected CI checks before calling Gemini, grounds findings in changed lines, records review learnings, and sends outcomes to GitHub Checks and Slack. **It never approves or merges a PR.**
+
+[Live dashboard ↗](https://pr-reviewer-agent-i3su.onrender.com/dashboard) &nbsp; · &nbsp; [How it works ↗](https://github.com/praveen24lingam/PR-Reviewer-Agent/blob/main/docs/ARCHITECTURE.md)
+
+<sub>TypeScript · Probot · Gemini · PostgreSQL/Prisma · Slack</sub>
+
+</td>
+</tr>
+</table>
+
+## Other things I’ve built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Sehat360 ↗](https://github.com/praveen24lingam/Sehat360)
+
+Hindi and English health access: public schemes, medicine discovery, vaccination schedules, maternal care, and prescription tools in one mobile-first app.
 
 <sub>Next.js · TypeScript · Supabase · Gemini</sub>
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-#### [Navgurukul Onboarding ↗](https://github.com/praveen24lingam/Onboarding-automation)
+### [Navgurukul Onboarding ↗](https://github.com/praveen24lingam/Onboarding-automation)
 
-**A clearer first stretch at work.** Role-based spaces for employees, buddies, managers, and P&C; tasks are assigned through the onboarding journey, with deadlines and overdue follow-up built in.
+Employee onboarding with separate views for employees, buddies, managers, and P&C. Tasks follow the onboarding journey, with deadlines and overdue escalation.
 
 <sub>Next.js · NestJS · PostgreSQL · Prisma · Redis</sub>
-
-</td>
-<td width="33%" valign="top">
-
-#### [AI Agent Evaluation ↗](https://github.com/praveen24lingam/ai-agent-dashboard)
-
-**See how an agent actually performed.** Manage agents, send evaluation runs, inspect success and latency, and drill into results with configurable sampling and PII masking.
-
-<sub>Next.js · JavaScript · Supabase · Recharts</sub>
 
 </td>
 </tr>
@@ -68,7 +80,5 @@ Recent projects have taken me from a Hindi/English health access app to employee
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/praveen24lingam/praveen24lingam/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph animation" />
-
-<sub>Thanks for stopping by. Have a look around.</sub>
 
 </div>
