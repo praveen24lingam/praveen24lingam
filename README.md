@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/praveen24lingam/praveen24lingam/main/assets/profile-hero.svg?v=reviewpilot-2" width="100%" alt="Praveen Lingam — Assist the reviewer. Keep the decision human. Code review, health access, people operations." />
+<img src="https://raw.githubusercontent.com/praveen24lingam/praveen24lingam/05c8353/assets/profile-hero.svg" width="100%" alt="Praveen Lingam — Assist the reviewer. Keep the decision human. Code review, health access, people operations." />
 
 <a href="https://github.com/praveen24lingam/PR-Reviewer-Agent"><img src="https://img.shields.io/badge/BUILDING-ReviewPilot-26324A?style=flat-square&logo=github&logoColor=white" alt="ReviewPilot source code" /></a>
 &nbsp;
