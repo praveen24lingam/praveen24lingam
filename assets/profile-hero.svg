@@ -22,10 +22,10 @@
   <circle cx="1097" cy="120" r="2" fill="#FFE1B8"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
   <path d="M75 65h34M75 65v34M1125 365h-34M1125 365v-34" stroke="#B4E9E5" stroke-opacity=".38"/>
   <text x="92" y="112" fill="#89D9CD" font-family="monospace" font-size="12" letter-spacing="3">PRAVEEN LINGAM  /  DEVELOPER</text>
-  <text x="88" y="203" fill="#F4F3F0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="61" font-weight="650" letter-spacing="-2.2">Software for real work.</text>
-  <text x="92" y="246" fill="#C8D3DC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Health access · people operations · code review</text>
+  <text x="88" y="203" fill="#F4F3F0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="61" font-weight="650" letter-spacing="-2.2">Praveen Lingam</text>
+  <text x="92" y="246" fill="#C8D3DC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Assist the reviewer. Keep the decision human.</text>
   <path d="M92 280h80" stroke="#F3B98E" stroke-width="2"/>
   <text x="92" y="310" fill="#A5B4C2" font-family="monospace" font-size="12" letter-spacing="1.5">PRODUCT UI  /  SYSTEMS  /  AUTOMATION</text>
-  <text x="92" y="382" fill="#90A7B0" font-family="monospace" font-size="11" letter-spacing="2">GOOD SOFTWARE RESPECTS THE PEOPLE USING IT</text>
+  <text x="92" y="382" fill="#90A7B0" font-family="monospace" font-size="11" letter-spacing="2">CODE REVIEW  /  HEALTH ACCESS  /  PEOPLE OPERATIONS</text>
 </g>
 </svg>

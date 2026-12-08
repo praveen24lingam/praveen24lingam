@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/praveen24lingam/praveen24lingam/main/assets/profile-hero.svg?v=reviewpilot-1" width="100%" alt="Praveen Lingam — software for real work. Health access, people operations, code review." />
+<img src="https://raw.githubusercontent.com/praveen24lingam/praveen24lingam/main/assets/profile-hero.svg?v=reviewpilot-2" width="100%" alt="Praveen Lingam — Assist the reviewer. Keep the decision human. Code review, health access, people operations." />
 
 <a href="https://github.com/praveen24lingam/PR-Reviewer-Agent"><img src="https://img.shields.io/badge/BUILDING-ReviewPilot-26324A?style=flat-square&logo=github&logoColor=white" alt="ReviewPilot source code" /></a>
 &nbsp;
@@ -12,11 +12,9 @@
 <tr>
 <td width="58%" valign="top">
 
-### What I make
+### Current focus
 
-I’m Praveen. I work across product UI, APIs, and the workflows behind them. The common thread in my recent work: software should help someone make progress without taking the decision away from them.
-
-Right now I’m building **ReviewPilot**, a GitHub App that waits for CI, reviews only changed code, and leaves every merge decision with the team.
+I’m Praveen. Right now I’m building **ReviewPilot**: a GitHub App that waits for selected CI checks, reviews only changed lines, and returns an advisory check tied to the commit. The maintainer keeps the merge decision.
 
 </td>
 <td width="42%" valign="top">
