@@ -1,75 +1,83 @@
 <div align="center">
 
-<img src="./assets/profile-hero-v2.svg" width="100%" alt="Praveen Lingam — Assist the reviewer. Keep the decision human. Code review, health access, people operations." />
+<img src="./assets/profile-hero-v2.svg" width="100%" alt="Praveen Lingam — building thoughtful software for health, teams, and the web." />
 
-<a href="https://github.com/praveen24lingam/PR-Reviewer-Agent"><img src="https://img.shields.io/badge/BUILDING-ReviewPilot-26324A?style=flat-square&logo=github&logoColor=white" alt="ReviewPilot source code" /></a>
-&nbsp;
-<a href="https://pr-reviewer-agent-i3su.onrender.com/dashboard"><img src="https://img.shields.io/badge/OPEN-Live%20review%20dashboard-176B68?style=flat-square&logo=github&logoColor=white" alt="ReviewPilot live dashboard" /></a>
+<br />
+
+<a href="https://github.com/praveen24lingam"><img src="https://img.shields.io/badge/GITHUB-PRAVEEN24LINGAM-17212B?style=flat-square&logo=github&logoColor=E8F3F1" alt="GitHub profile" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/praveen24lingam?tab=repositories"><img src="https://img.shields.io/badge/EXPLORING-PRODUCT_ENGINEERING-17212B?style=flat-square&logo=astro&logoColor=79D8C5" alt="Product engineering" /></a>
 
 </div>
 
+<br />
+
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="56%" valign="top">
 
-### Current focus
+### `whoami`
 
-I’m Praveen. Right now I’m building **ReviewPilot**: a GitHub App that waits for selected CI checks, reviews only changed lines, and returns an advisory check tied to the commit. The maintainer keeps the merge decision.
+```json
+{
+  "name": "Praveen Lingam",
+  "work": "product-minded software engineering",
+  "interests": ["useful interfaces", "automation", "AI"],
+  "approach": "make complex workflows feel clear"
+}
+```
 
 </td>
-<td width="42%" valign="top">
+<td width="44%" valign="top">
 
-### Tools I use
+### Building across
 
-<img src="https://skillicons.dev/icons?i=ts,nodejs,postgres,prisma,docker,githubactions&theme=dark&perline=3" alt="TypeScript, Node.js, PostgreSQL, Prisma, Docker, GitHub Actions" />
+Health access · people operations · AI evaluation
 
-<sub>Probot · Gemini · Slack · Vitest</sub>
+I like turning real-world workflows into calm, practical products—from multilingual health tools to onboarding systems and evaluation dashboards.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### Tools in the workshop
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,postgres,supabase,prisma,docker&theme=dark&perline=10" alt="TypeScript, JavaScript, React, Next.js, Node.js, NestJS, PostgreSQL, Supabase, Prisma, Docker" />
 
 </td>
 </tr>
 </table>
 
-## Work in progress
+## Selected work
 
 <table>
 <tr>
-<td width="39%" valign="middle">
-<a href="https://github.com/praveen24lingam/PR-Reviewer-Agent"><img src="./assets/reviewpilot-terminal.svg" width="100%" alt="Animated ReviewPilot pull request review terminal" /></a>
-</td>
-<td width="61%" valign="top">
-
-### [ReviewPilot · PR Reviewer Agent ↗](https://github.com/praveen24lingam/PR-Reviewer-Agent)
-
-A GitHub App for a better first pass on pull requests. It waits for selected CI checks before calling Gemini, grounds findings in changed lines, records review learnings, and sends outcomes to GitHub Checks and Slack. **It never approves or merges a PR.**
-
-[Live dashboard ↗](https://pr-reviewer-agent-i3su.onrender.com/dashboard) &nbsp; · &nbsp; [How it works ↗](https://github.com/praveen24lingam/PR-Reviewer-Agent/blob/main/docs/ARCHITECTURE.md)
-
-<sub>TypeScript · Probot · Gemini · PostgreSQL/Prisma · Slack</sub>
-
-</td>
-</tr>
-</table>
-
-## Other things I’ve built
-
-<table>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### [Sehat360 ↗](https://github.com/praveen24lingam/Sehat360)
 
-Hindi and English health access: public schemes, medicine discovery, vaccination schedules, maternal care, and prescription tools in one mobile-first app.
+Health access in Hindi and English: discover medicines and public schemes, explore vaccination schedules, and find maternal-care resources in one mobile-first experience.
 
 <sub>Next.js · TypeScript · Supabase · Gemini</sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### [Navgurukul Onboarding ↗](https://github.com/praveen24lingam/Onboarding-automation)
+### [Onboarding Automation ↗](https://github.com/praveen24lingam/Onboarding-automation)
 
-Employee onboarding with separate views for employees, buddies, managers, and P&C. Tasks follow the onboarding journey, with deadlines and overdue escalation.
+An employee onboarding journey with role-specific workspaces, guided tasks, deadlines, and overdue escalations for employees, buddies, managers, and P&C.
 
 <sub>Next.js · NestJS · PostgreSQL · Prisma · Redis</sub>
+
+</td>
+<td width="33%" valign="top">
+
+### [AI Agent Dashboard ↗](https://github.com/praveen24lingam/ai-agent-dashboard)
+
+A self-service evaluation dashboard for agent runs, with configurable sampling, run-level inspection, trends, and privacy-aware data handling.
+
+<sub>Next.js · JavaScript · Supabase · Recharts</sub>
 
 </td>
 </tr>
@@ -77,6 +85,6 @@ Employee onboarding with separate views for employees, buddies, managers, and P&
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/praveen24lingam/praveen24lingam/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph animation" />
+<img src="https://raw.githubusercontent.com/praveen24lingam/praveen24lingam/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution graph" />
 
 </div>
