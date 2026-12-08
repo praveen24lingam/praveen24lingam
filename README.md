@@ -39,7 +39,7 @@ I’m Praveen, a product-minded engineer drawn to the moments where a messy work
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/praveen24lingam/Sehat360"><img src="./assets/sehat360-card.svg" width="100%" alt="Illustration of Sehat360's health access interface" /></a>
 
 ### [Sehat360 ↗](https://github.com/praveen24lingam/Sehat360)
@@ -48,7 +48,7 @@ Health tools made easier to reach in Hindi and English: medicine discovery, publ
 
 <sub>Next.js · TypeScript · Supabase · Gemini</sub>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/praveen24lingam/Onboarding-automation"><img src="./assets/onboarding-card.svg" width="100%" alt="Illustration of an employee onboarding journey" /></a>
 
 ### [Onboarding Automation ↗](https://github.com/praveen24lingam/Onboarding-automation)
@@ -57,14 +57,20 @@ A coordinated onboarding journey with role-specific workspaces, guided tasks, de
 
 <sub>Next.js · NestJS · PostgreSQL · Prisma · Redis</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/praveen24lingam/ai-agent-dashboard"><img src="./assets/agent-eval-card.svg" width="100%" alt="Illustration of an AI agent evaluation dashboard" /></a>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<table><tr>
+<td width="42%" valign="middle"><a href="https://github.com/praveen24lingam/ai-agent-dashboard"><img src="./assets/agent-eval-card.svg" width="100%" alt="Illustration of an AI agent evaluation dashboard" /></a></td>
+<td width="58%" valign="middle">
 
 ### [AI Agent Dashboard ↗](https://github.com/praveen24lingam/ai-agent-dashboard)
 
 A self-service place to inspect agent runs, follow trends, and tune evaluation sampling with privacy-aware data handling.
 
 <sub>Next.js · JavaScript · Supabase · Recharts</sub>
+</td>
+</tr></table>
 </td>
 </tr>
 </table>
