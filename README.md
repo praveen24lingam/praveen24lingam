@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Praveen Lingam — Full-Stack &amp; AI Developer" />
+  <img src="assets/intro.svg" width="100%" alt="Praveen Lingam — Full-Stack &amp; AI Developer" />
 </div>
 
 <br />
@@ -17,7 +17,7 @@
 <br />
 
 <div align="center">
-  <img src="assets/projects.svg" width="100%" alt="Selected work" />
+  <img src="assets/work.svg" width="100%" alt="Selected work" />
 </div>
 
 <div align="center">
@@ -52,5 +52,5 @@
 <br />
 
 <div align="center">
-  <img src="assets/footer.svg" width="100%" alt="Let's build something." />
+  <img src="assets/outro.svg" width="100%" alt="Let's build something." />
 </div>
