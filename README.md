@@ -1,98 +1,96 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:172554,100:0E7490&height=220&section=header&text=Praveen%20Lingam&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=I%20build%20useful%20products%20from%20complex%20workflows.&descAlignY=60&descSize=16&animation=fadeIn" alt="Praveen Lingam — product-minded full-stack developer" />
+<img src="./assets/profile-hero.svg" width="100%" alt="Praveen Lingam — software for people and real workflows" />
 
-<a href="https://github.com/praveen24lingam"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-111827?style=flat-square&logo=github&logoColor=white" alt="Explore my GitHub" /></a>
-&nbsp;
-<a href="https://github.com/praveen24lingam?tab=repositories"><img src="https://img.shields.io/badge/Repositories-See%20all-0E7490?style=flat-square&logo=git&logoColor=white" alt="See all repositories" /></a>
+<a href="https://github.com/praveen24lingam"><img src="https://img.shields.io/badge/GitHub-Explore%20the%20work-111827?style=flat-square&logo=github&logoColor=white" alt="Explore GitHub repositories" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/praveen24lingam?tab=repositories"><img src="https://img.shields.io/badge/Currently-Shipping%20useful%20software-0E7490?style=flat-square&logo=githubactions&logoColor=white" alt="Currently shipping useful software" /></a>
 
 </div>
 
 <table>
 <tr>
-<td width="52%" valign="top">
+<td width="53%" valign="top">
 
 ### `whoami`
 
-```json
-{
-  "name": "Praveen Lingam",
-  "role": "Full-stack product builder",
-  "work": ["web platforms", "automation", "AI evaluation"],
-  "default_mode": "ship → learn → refine"
-}
+```yaml
+name: Praveen Lingam
+craft: product-minded full-stack engineering
+building:
+  - clear interfaces for complex services
+  - automation that removes operational friction
+  - tools to evaluate AI systems
 ```
 
-I like turning messy, real-world processes into clear interfaces and dependable software. My recent work spans health access, onboarding operations, and tools for understanding AI systems.
+I build software around people and the work they need to get done. Lately, that means health access, onboarding flows, and AI evaluation dashboards.
 
 </td>
-<td width="48%" valign="top">
+<td width="47%" valign="top">
 
-### In the build queue
+### Current coordinates
 
-**Human-first platforms** · Making complex services easier to navigate, including health and learning experiences.
+**01 / PRODUCT** — Useful before impressive. Start with the real user and the messy bit of the workflow.
 
-**Workflow automation** · Connecting onboarding, people, and operational steps into one usable flow.
+**02 / SYSTEMS** — TypeScript across UI and services; data models and automation that can grow with the product.
 
-**AI observability** · Giving teams practical ways to evaluate agent runs and inspect performance.
+**03 / AI** — Practical evaluation and visibility for agent behavior, beyond a demo prompt.
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### Stack I reach for
+### Tools in the kit
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,tailwind,supabase,postgres,mongodb,redis,prisma,docker&theme=dark&perline=7" alt="TypeScript, JavaScript, React, Next.js, Node.js, NestJS, Tailwind, Supabase, PostgreSQL, MongoDB, Redis, Prisma, Docker" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,tailwind,supabase,postgres,mongodb,redis,prisma,docker&theme=dark&perline=7" alt="TypeScript, JavaScript, React, Next.js, Node.js, NestJS, Tailwind, Supabase, PostgreSQL, MongoDB, Redis, Prisma and Docker" />
 </div>
 
 </td>
 </tr>
 </table>
 
-## Selected work
+## Selected work <sub> / things with a job to do</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
+<img src="./assets/sehat360.svg" width="100%" alt="Abstract health access interface artwork" />
 
-### [Sehat360](https://github.com/praveen24lingam/Sehat360)
+### [Sehat360 ↗](https://github.com/praveen24lingam/Sehat360)
 
-A multilingual health access experience, with medicine and scheme discovery, savings tools, and a mobile-first dashboard.
+A multilingual health access experience for finding medicines and public schemes, with savings tools and a mobile-first dashboard.
 
-`Next.js` &nbsp; `TypeScript` &nbsp; `Supabase` &nbsp; `Gemini`
-
+<sub>Next.js · TypeScript · Supabase · Gemini</sub>
 </td>
 <td width="33%" valign="top">
+<img src="./assets/onboarding.svg" width="100%" alt="Onboarding steps connected by an animated path" />
 
-### [Onboarding Automation](https://github.com/praveen24lingam/Onboarding-automation)
+### [Onboarding Automation ↗](https://github.com/praveen24lingam/Onboarding-automation)
 
-A full-stack onboarding system built around real operational workflows, with a Next.js app and a NestJS API.
+An operations platform that brings onboarding steps into a single flow, backed by a dedicated API and shared types.
 
-`Next.js` &nbsp; `NestJS` &nbsp; `Prisma` &nbsp; `Redis`
-
+<sub>Next.js · NestJS · Prisma · Redis</sub>
 </td>
 <td width="33%" valign="top">
+<img src="./assets/agent-dashboard.svg" width="100%" alt="Animated AI evaluation metrics chart" />
 
-### [AI Agent Dashboard](https://github.com/praveen24lingam/ai-agent-dashboard)
+### [AI Agent Dashboard ↗](https://github.com/praveen24lingam/ai-agent-dashboard)
 
-A self-service evaluation workspace for managing agents, ingesting runs, and exploring performance metrics.
+A self-service workspace to manage agents, ingest evaluation runs, and explore performance metrics.
 
-`Next.js` &nbsp; `React` &nbsp; `Supabase` &nbsp; `Recharts`
-
+<sub>Next.js · React · Supabase · Recharts</sub>
 </td>
 </tr>
 </table>
 
-## Contribution trail
+## The contribution trail
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/praveen24lingam/praveen24lingam/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph snake" />
+<img src="https://raw.githubusercontent.com/praveen24lingam/praveen24lingam/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated snake moving across the GitHub contribution graph" />
 
-</div>
+<sub>Make it clear. Make it useful. Keep moving.</sub>
 
-<div align="center">
-<sub>Build things people can use. Keep making them better.</sub>
 </div>

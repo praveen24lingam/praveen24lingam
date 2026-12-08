@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Praveen Lingam — software for people and real workflows</title>
+<desc id="desc">A cinematic midnight-blue scene with a glowing horizon, moving light trails and an abstract orbital interface.</desc>
+<defs>
+  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080E1B"/><stop offset=".52" stop-color="#101C32"/><stop offset="1" stop-color="#07111D"/></linearGradient>
+  <linearGradient id="beam" x1="0" x2="1"><stop stop-color="#27D8C2" stop-opacity="0"/><stop offset=".48" stop-color="#27D8C2" stop-opacity=".9"/><stop offset="1" stop-color="#FFC987" stop-opacity="0"/></linearGradient>
+  <linearGradient id="titleGlow" x1="0" x2="1"><stop stop-color="#F4F7FF"/><stop offset=".62" stop-color="#C9E8F0"/><stop offset="1" stop-color="#FFD6A0"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#1BC8C0" stop-opacity=".27"/><stop offset="1" stop-color="#1BC8C0" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#A7D9E8" stroke-opacity=".08" stroke-width="1"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+  <clipPath id="clip"><rect width="1200" height="420" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="420" fill="url(#night)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <ellipse cx="950" cy="215" rx="350" ry="280" fill="url(#halo)"/>
+  <path d="M0 336 Q290 280 570 326 T1200 298" fill="none" stroke="#26D9C3" stroke-opacity=".18" stroke-width="1"/>
+  <path d="M0 350 Q300 296 600 339 T1200 315" fill="none" stroke="#E4B97D" stroke-opacity=".15" stroke-width="1"/>
+  <ellipse cx="918" cy="209" rx="240" ry="170" fill="none" stroke="#76E1D9" stroke-opacity=".22" stroke-width="1" transform="rotate(-18 918 209)"/>
+  <ellipse cx="918" cy="209" rx="190" ry="132" fill="none" stroke="#76E1D9" stroke-opacity=".27" stroke-width="1" transform="rotate(34 918 209)"/>
+  <circle cx="918" cy="209" r="100" fill="#0A1727" fill-opacity=".8" stroke="#B4F5E9" stroke-opacity=".35"/>
+  <circle cx="918" cy="209" r="82" fill="none" stroke="#2CD5C3" stroke-opacity=".24" stroke-dasharray="2 8"/>
+  <path d="M918 161v96M870 209h96" stroke="#79E7D9" stroke-opacity=".18"/>
+  <circle cx="918" cy="209" r="49" fill="#24CDBD" fill-opacity=".1" filter="url(#blur)"/>
+  <path d="M885 209l22 22 46-51" fill="none" stroke="#B8FFF1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".86"/>
+  <circle r="5" fill="#B3FFF2"><animateMotion dur="9s" repeatCount="indefinite" path="M 918,39 A 240,170 -18 1 1 917,39"/></circle>
+  <circle r="3.5" fill="#FFD09B"><animateMotion dur="12s" repeatCount="indefinite" path="M 918,77 A 190,132 34 1 0 919,77"/></circle>
+  <circle cx="1070" cy="95" r="2" fill="#D5F6FF"><animate attributeName="opacity" values=".25;1;.25" dur="3.8s" repeatCount="indefinite"/></circle>
+  <circle cx="806" cy="308" r="2" fill="#FFD09B"><animate attributeName="opacity" values=".2;.9;.2" dur="4.7s" repeatCount="indefinite"/></circle>
+  <path d="M0 322 C245 281 383 364 616 314 S942 294 1200 245" fill="none" stroke="#26D9C3" stroke-opacity=".45" stroke-width="2" filter="url(#soft)"/>
+  <path d="M-50 345 C232 300 386 378 613 329 S940 308 1260 258" fill="none" stroke="url(#beam)" stroke-width="2">
+    <animate attributeName="stroke-dasharray" values="0 1600;460 1140;0 1600" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="0;-780;-1600" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M72 54h42M72 54v42M1128 366h-42M1128 366v-42" stroke="#9DEDE2" stroke-opacity=".48"/>
+  <text x="92" y="103" fill="#8ADFD4" font-family="monospace" font-size="13" letter-spacing="3">PRODUCT ENGINEERING / 01</text>
+  <text x="88" y="190" fill="url(#titleGlow)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="61" font-weight="700" letter-spacing="-2">Praveen Lingam</text>
+  <text x="92" y="233" fill="#D7E4EF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" letter-spacing=".3">Software for people and real workflows.</text>
+  <path d="M92 270h270" stroke="#8ADFD4" stroke-opacity=".55"/>
+  <text x="92" y="304" fill="#9AAEC0" font-family="monospace" font-size="13" letter-spacing="1.4">FULL-STACK  ·  AUTOMATION  ·  APPLIED AI</text>
+  <text x="92" y="374" fill="#7890A5" font-family="monospace" font-size="11" letter-spacing="2">DESIGN CLEARLY  /  BUILD RELIABLY  /  SHIP OFTEN</text>
+</g>
+</svg>
