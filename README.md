@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/profile-hero-v2.svg" width="100%" alt="Praveen Lingam — building thoughtful software for health, teams, and the web." />
+<img src="./assets/night-systems.svg" width="100%" alt="Praveen Lingam — I build software that makes complex work feel simple." />
 
 <br />
 
-<a href="https://github.com/praveen24lingam"><img src="https://img.shields.io/badge/GITHUB-PRAVEEN24LINGAM-17212B?style=flat-square&logo=github&logoColor=E8F3F1" alt="GitHub profile" /></a>
-&nbsp;&nbsp;
-<a href="https://github.com/praveen24lingam?tab=repositories"><img src="https://img.shields.io/badge/EXPLORING-PRODUCT_ENGINEERING-17212B?style=flat-square&logo=astro&logoColor=79D8C5" alt="Product engineering" /></a>
+<a href="https://github.com/praveen24lingam?tab=repositories">PROJECTS</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/praveen24lingam">GITHUB</a>
 
 </div>
 
@@ -16,34 +16,20 @@
 <tr>
 <td width="56%" valign="top">
 
-### `whoami`
+### A little about how I build
 
-```json
-{
-  "name": "Praveen Lingam",
-  "work": "product-minded software engineering",
-  "interests": ["useful interfaces", "automation", "AI"],
-  "approach": "make complex workflows feel clear"
-}
-```
+I’m Praveen, a product-minded engineer drawn to the moments where a messy workflow can become a clear, useful tool. Lately, that means building across **health access**, **people operations**, and **AI evaluation**.
 
 </td>
 <td width="44%" valign="top">
 
-### Building across
+### The stack behind it
 
-Health access · people operations · AI evaluation
+**Languages** &nbsp; TypeScript · JavaScript
 
-I like turning real-world workflows into calm, practical products—from multilingual health tools to onboarding systems and evaluation dashboards.
+**Web** &nbsp; React · Next.js · NestJS · Node.js
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### Tools in the workshop
-
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,postgres,supabase,prisma,docker&theme=dark&perline=10" alt="TypeScript, JavaScript, React, Next.js, Node.js, NestJS, PostgreSQL, Supabase, Prisma, Docker" />
+**Data** &nbsp; PostgreSQL · Supabase · Prisma · Redis
 
 </td>
 </tr>
@@ -54,36 +40,40 @@ I like turning real-world workflows into calm, practical products—from multili
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/praveen24lingam/Sehat360"><img src="./assets/sehat360-card.svg" width="100%" alt="Illustration of Sehat360's health access interface" /></a>
 
 ### [Sehat360 ↗](https://github.com/praveen24lingam/Sehat360)
 
-Health access in Hindi and English: discover medicines and public schemes, explore vaccination schedules, and find maternal-care resources in one mobile-first experience.
+Health tools made easier to reach in Hindi and English: medicine discovery, public schemes, vaccination schedules, and maternal care.
 
 <sub>Next.js · TypeScript · Supabase · Gemini</sub>
-
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/praveen24lingam/Onboarding-automation"><img src="./assets/onboarding-card.svg" width="100%" alt="Illustration of an employee onboarding journey" /></a>
 
 ### [Onboarding Automation ↗](https://github.com/praveen24lingam/Onboarding-automation)
 
-An employee onboarding journey with role-specific workspaces, guided tasks, deadlines, and overdue escalations for employees, buddies, managers, and P&C.
+A coordinated onboarding journey with role-specific workspaces, guided tasks, deadlines, and overdue escalations.
 
 <sub>Next.js · NestJS · PostgreSQL · Prisma · Redis</sub>
-
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/praveen24lingam/ai-agent-dashboard"><img src="./assets/agent-eval-card.svg" width="100%" alt="Illustration of an AI agent evaluation dashboard" /></a>
 
 ### [AI Agent Dashboard ↗](https://github.com/praveen24lingam/ai-agent-dashboard)
 
-A self-service evaluation dashboard for agent runs, with configurable sampling, run-level inspection, trends, and privacy-aware data handling.
+A self-service place to inspect agent runs, follow trends, and tune evaluation sampling with privacy-aware data handling.
 
 <sub>Next.js · JavaScript · Supabase · Recharts</sub>
-
 </td>
 </tr>
 </table>
 
 <div align="center">
+
+<sub>Made with curiosity. Built for people using the other side of the screen.</sub>
+
+<br /><br />
 
 <img src="https://raw.githubusercontent.com/praveen24lingam/praveen24lingam/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution graph" />
 
